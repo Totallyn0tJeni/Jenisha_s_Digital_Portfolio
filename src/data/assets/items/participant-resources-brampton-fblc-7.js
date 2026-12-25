@@ -17,7 +17,7 @@ export default {
   dominant_color: "red",
   alt_text: "Participant Resources — Brampton FBLC #7",
   source_zip: "2175747342855427547",
-  source_folder: "2175747342855427547/5_Founder's Den 2026 Competitor Information Package ",
+  source_folder: "2175747342855427547/5_Founders Den 2026 Competitor Information Package ",
   original_filename: "7.png",
   inferred_metadata: true,
   web_path: "/images/marketing/founders-den-2026-marketing/participant-resources-brampton-fblc-7-full.jpg",

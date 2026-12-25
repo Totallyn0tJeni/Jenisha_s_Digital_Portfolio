@@ -1,15 +1,15 @@
 export default {
   id: "founders-den-2026-marketing",
   slug: "founders-den-2026-marketing",
-  title: "Founder's Den 2026 Marketing & Operations",
+  title: "Founders Den 2026 Marketing & Operations",
   tagline: "Directed operations and marketing for a national student entrepreneurship competition awarding $1,500 in seed capital.",
-  description: "Full-scale branding, competitor communications, and event-day operations for Founder's Den 2026, a startup accelerator and pitch competition run by Brampton FBLC, JEC, and TA.",
-  content: "Founder's Den 2026 ('Intelligence Redefined') is a startup accelerator and business plan competition for student founders, evaluated on a 60% business plan / 40% pitch framework, with the top 15 teams advancing to in-person finals judged by a four-person panel. As Vice Chairwoman (Operations) from April to June 2026 and Chief Director, I directed operational planning, coordinated executive committees, led cross-functional teams, supervised department leaders, and oversaw project timelines for the competition, on behalf of Brampton FBLC, JEC & TA.",
-  case_study: "As Vice Chairwoman (Operations) and Chief Director, I led both the operational planning and the marketing/communications behind Founder's Den 2026. On the marketing side, that meant building the competition's full brand identity — the neon maple-leaf 'Founder's Den 2026' mark, the 'Intelligence Redefined' tagline, and a consistent visual system carried across every touchpoint: the competitor information package, the event schedule, staff/judge recruitment, and venue signage. On the operations side, I coordinated venue logistics (yScape Markham for finals), catering (Tim Hortons breakfast, Pizza Pizza lunch), zone signage (Staff Office, Judge Office, Restricted Zone), and a 25+ sponsor and partner roster spanning universities (University of Toronto, Waterloo, York, Brock, TMU), accelerators (ICUBE UTM, yScape, Y2 Entrepreneurship Labs), and community organizations (Rotary International, JA Canada).",
+  description: "Full-scale branding, competitor communications, and event-day operations for Founders Den 2026, a startup accelerator and pitch competition run by Brampton FBLC, JEC, and TA.",
+  content: "Founders Den 2026 ('Intelligence Redefined') is a startup accelerator and business plan competition for student founders, evaluated on a 60% business plan / 40% pitch framework, with the top 15 teams advancing to in-person finals judged by a four-person panel. As Vice Chairwoman (Operations) from April to June 2026 and Chief Director, I directed operational planning, coordinated executive committees, led cross-functional teams, supervised department leaders, and oversaw project timelines for the competition, on behalf of Brampton FBLC, JEC & TA.",
+  case_study: "As Vice Chairwoman (Operations) and Chief Director, I led both the operational planning and the marketing/communications behind Founders Den 2026. On the marketing side, that meant building the competition's full brand identity — the neon maple-leaf 'Founders Den 2026' mark, the 'Intelligence Redefined' tagline, and a consistent visual system carried across every touchpoint: the competitor information package, the event schedule, staff/judge recruitment, and venue signage. On the operations side, I coordinated venue logistics (yScape Markham for finals), catering (Tim Hortons breakfast, Pizza Pizza lunch), zone signage (Staff Office, Judge Office, Restricted Zone), and a 25+ sponsor and partner roster spanning universities (University of Toronto, Waterloo, York, Brock, TMU), accelerators (ICUBE UTM, yScape, Y2 Entrepreneurship Labs), and community organizations (Rotary International, JA Canada).",
   problem: "A student-run national competition needed professional-grade branding and clear competitor/staff communications to be credible to university and industry sponsors, while operating on a volunteer team with no dedicated design department.",
   solution: "Built one cohesive brand system and reused it consistently across every deliverable — competition rules, schedule, staff recruitment, and physical signage — so the event read as polished and unified despite being produced by a student team.",
 
-  challenge: "Founder's Den needed to look and feel like a credible national accelerator (competing for the attention of university sponsors and industry judges) while being staffed and produced entirely by high school students.",
+  challenge: "Founders Den needed to look and feel like a credible national accelerator (competing for the attention of university sponsors and industry judges) while being staffed and produced entirely by high school students.",
   goals: [
     "Establish a professional, cohesive brand identity for the 2026 competition",
     "Clearly communicate competition rules and judging criteria (60% business plan / 40% pitch) to competitors",
@@ -28,7 +28,7 @@ export default {
   ],
   campaign_type: "Competition Branding & Event Operations",
   deliverables: [
-    "Founder's Den 2026 brand identity and event poster",
+    "Founders Den 2026 brand identity and event poster",
     "Competitor Information Package (rules, rubrics, prize structure)",
     "Full event schedule (preliminaries + finals)",
     "Staff officer recruitment campaign",
@@ -38,7 +38,7 @@ export default {
   related_experience_id: "brampton-fblc",
 
   tech_stack: ["Canva", "Photoshop", "Google Workspace", "Instagram"],
-  tags: ["Founder's Den", "marketing", "branding", "event operations", "entrepreneurship", "competition", "signage", "leadership"],
+  tags: ["Founders Den", "marketing", "branding", "event operations", "entrepreneurship", "competition", "signage", "leadership"],
   location: "Brampton, Ontario, Canada",
   category: "Competition Branding & Event Operations",
   work_type: "marketing_campaign",

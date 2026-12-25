@@ -2,7 +2,7 @@ export default {
   id: "fpc-2026-cover",
   title: "FPC 2026 — Financial Planners' Conference",
   organization: "Brampton FBLC, JEC & TA",
-  campaign: "Founder's Den 2026",
+  campaign: "Founders Den 2026",
   category: "Posters",
   platform: "Instagram",
   image_url: "/images/marketing/fpc-2026/fpc-2026-cover.jpg",

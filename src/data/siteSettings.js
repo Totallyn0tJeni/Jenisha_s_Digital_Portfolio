@@ -22,7 +22,7 @@ export const siteSettings = {
   about_hero_title: 'The story behind the résumé',
   about_hero_subtitle:
     "A closer look at how a robotics pit, a marketing deck, and a code editor all somehow became the same job.",
-  about_bio: `I'm Jenisha — a first-year Computer Science Co-op student at McMaster University, working toward an Honours Bachelor of Applied Science with a minor in Innovation. Before university, I spent four years at Chinguacousy Secondary School stacking up leadership roles the way other people collect course credits: one led to the next, and eventually there were more executive titles than could fit on a single résumé page.
+  about_bio: `I'm Jenisha — a first-year Computer Science Co-op student at McMaster University, working toward an Honours Bachelor of Applied Science with minors in Innovation and AI & Analytics in Business. Before university, I spent four years at Chinguacousy Secondary School stacking up leadership roles the way other people collect course credits: one led to the next, and eventually there were more executive titles than could fit on a single résumé page.
 
 My throughline is communication — figuring out how to make something complicated (a robot's scouting data, a hackathon's brand system, a home automation dashboard) legible to the people who actually have to use it. That's shown up as marketing direction for a FIRST Robotics team, board-level governance for a youth business nonprofit, and, increasingly, as code.
 

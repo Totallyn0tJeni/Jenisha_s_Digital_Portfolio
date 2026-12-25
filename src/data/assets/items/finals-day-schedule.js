@@ -17,7 +17,7 @@ export default {
   dominant_color: "green",
   alt_text: "Finals Day Schedule",
   source_zip: "3587625827006184562",
-  source_folder: "3587625827006184562/2_Founder's Den Schedule ",
+  source_folder: "3587625827006184562/2_Founders Den Schedule ",
   original_filename: "3.png",
   inferred_metadata: false,
   web_path: "/images/marketing/founders-den-2026-marketing/finals-day-schedule-full.jpg",
