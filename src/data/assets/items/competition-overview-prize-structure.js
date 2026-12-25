@@ -17,7 +17,7 @@ export default {
   dominant_color: "black",
   alt_text: "Competition Overview & Prize Structure",
   source_zip: "2175747342855427547",
-  source_folder: "2175747342855427547/5_Founder's Den 2026 Competitor Information Package ",
+  source_folder: "2175747342855427547/5_Founders Den 2026 Competitor Information Package ",
   original_filename: "5.png",
   inferred_metadata: false,
   web_path: "/images/marketing/founders-den-2026-marketing/competition-overview-prize-structure-full.jpg",

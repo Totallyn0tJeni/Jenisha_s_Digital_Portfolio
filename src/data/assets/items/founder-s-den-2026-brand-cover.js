@@ -1,7 +1,7 @@
 export default {
   id: "founder-s-den-2026-brand-cover",
-  title: "Founder's Den 2026 Brand Cover",
-  description: "Founder's Den 2026 Brand Cover",
+  title: "Founders Den 2026 Brand Cover",
+  description: "Founders Den 2026 Brand Cover",
   organization: "Brampton FBLC, JEC & TA",
   campaign: "founders-den-2026-marketing",
   collection: "Digital Signage",
@@ -15,7 +15,7 @@ export default {
   orientation: "portrait",
   dimensions: {"width": 1728, "height": 2304},
   dominant_color: "black",
-  alt_text: "Founder's Den 2026 Brand Cover",
+  alt_text: "Founders Den 2026 Brand Cover",
   source_zip: "Copy_of_FOUNDER_s_DEN_-_2026",
   source_folder: "Copy_of_FOUNDER_s_DEN_-_2026",
   original_filename: "1.png",

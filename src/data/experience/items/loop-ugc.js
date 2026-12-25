@@ -4,7 +4,7 @@ export default {
   role_title: "Growth, Marketing & Outreach Intern",
   type: "Work",
   start_date: "2026-07-01",
-  end_date: "",
+  end_date: "2026-09-30",
   is_current: false,
   timeline_featured: true,
   timeline_date_display: "Summer 2026",

@@ -18,7 +18,7 @@ export default {
   alt_text: "Preliminaries Countdown",
   source_zip: "3587625827006184562",
   source_folder: "3587625827006184562",
-  original_filename: "3_Copy of Founder's Den.png",
+  original_filename: "3_Copy of Founders Den.png",
   inferred_metadata: false,
   group_title: "Preliminaries Countdown",
   web_path: "/images/marketing/founders-den-2026-marketing/preliminaries-countdown-full.jpg",

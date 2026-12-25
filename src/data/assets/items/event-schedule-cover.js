@@ -17,7 +17,7 @@ export default {
   dominant_color: "black",
   alt_text: "Event Schedule — Cover",
   source_zip: "3587625827006184562",
-  source_folder: "3587625827006184562/2_Founder's Den Schedule ",
+  source_folder: "3587625827006184562/2_Founders Den Schedule ",
   original_filename: "1.png",
   inferred_metadata: false,
   group_title: "Event Schedule",

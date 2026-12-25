@@ -2,7 +2,7 @@ export default {
   id: "winter-social-recap",
   title: "Winter Social Recap",
   organization: "Brampton FBLC, JEC & TA",
-  campaign: "Founder's Den 2026",
+  campaign: "Founders Den 2026",
   category: "Event Graphics",
   platform: "Instagram",
   image_url: "/images/marketing/winter-social/winter-social-cover.jpg",

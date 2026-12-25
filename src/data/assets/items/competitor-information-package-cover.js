@@ -17,7 +17,7 @@ export default {
   dominant_color: "black",
   alt_text: "Competitor Information Package — Cover",
   source_zip: "2175747342855427547",
-  source_folder: "2175747342855427547/5_Founder's Den 2026 Competitor Information Package ",
+  source_folder: "2175747342855427547/5_Founders Den 2026 Competitor Information Package ",
   original_filename: "1.png",
   inferred_metadata: false,
   group_title: "Competitor Information Package",
