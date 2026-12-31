@@ -26,7 +26,7 @@ export default function Awards() {
                       <div>
                         <h3 className="font-display font-semibold text-foreground">{award.title}</h3>
                         <p className="text-sm text-primary">{award.organization}</p>
-                        {award.date && <p className="text-xs text-muted-foreground mt-1">{new Date(award.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long' })}</p>}
+                        {award.date && <p className="text-xs text-muted-foreground mt-1">{new Date(award.date).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long' })}</p>}
                         {award.description && <p className="text-sm text-muted-foreground mt-2 leading-relaxed">{award.description}</p>}
                         {hasTimelineEntry && (
                           <Link to={`/timeline?highlight=${timelineId}`} className="inline-flex items-center gap-1.5 text-xs text-primary hover:text-primary/80 transition-premium mt-2">

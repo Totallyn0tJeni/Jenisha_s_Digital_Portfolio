@@ -55,7 +55,7 @@ export default function WorkDetail() {
             {work.status && work.status !== 'completed' && (
               <span className="px-3 py-1 rounded-full text-xs font-semibold capitalize bg-amber-500/15 text-amber-500">{work.status}</span>
             )}
-            {work.date && <time className="text-sm text-muted-foreground">{new Date(work.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long' })}</time>}
+            {work.date && <time className="text-sm text-muted-foreground">{new Date(work.date).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long' })}</time>}
           </div>
 
           <h1 className="font-display font-bold text-4xl md:text-6xl text-foreground leading-tight mb-4">{work.title}</h1>

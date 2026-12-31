@@ -84,7 +84,7 @@ export default function Certifications() {
                               <p className="text-sm text-primary">{cert.issuer}</p>
                               {cert.issue_date && (
                                 <p className="text-xs text-muted-foreground mt-1">
-                                  Issued {new Date(cert.issue_date).toLocaleDateString('en-US', { year: 'numeric', month: 'long' })}
+                                  Issued {new Date(cert.issue_date).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long' })}
                                 </p>
                               )}
                               {cert.description && <p className="text-xs text-muted-foreground mt-1.5 leading-relaxed">{cert.description}</p>}

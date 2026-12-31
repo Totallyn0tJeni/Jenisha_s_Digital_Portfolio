@@ -45,7 +45,7 @@ export default function Speaking() {
 }
 
 function EventCard({ event, past = false }) {
-  const date = event.date ? new Date(event.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }) : '';
+  const date = event.date ? new Date(event.date).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric' }) : '';
   return (
     <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="glass-card p-6">
       <div className="flex items-start justify-between gap-4 flex-wrap">

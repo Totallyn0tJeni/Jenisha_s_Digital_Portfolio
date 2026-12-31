@@ -4,7 +4,7 @@ import { Calendar, Clock } from 'lucide-react';
 
 export default function BlogCard({ post, index = 0 }) {
   const formattedDate = post.published_date
-    ? new Date(post.published_date).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })
+    ? new Date(post.published_date).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'short', day: 'numeric' })
     : '';
 
   return (

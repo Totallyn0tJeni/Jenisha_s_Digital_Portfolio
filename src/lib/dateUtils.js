@@ -6,6 +6,10 @@
  * Nothing else should call `new Date(...).toLocaleDateString(...)` directly —
  * import from here instead so formatting stays consistent and only needs to
  * change in one place.
+ *
+ * Content dates are date-only strings ("2026-05-01"), which JavaScript reads as
+ * midnight UTC. Always format them with `timeZone: 'UTC'`; in local time they
+ * show the previous day (and month) anywhere west of Greenwich, such as Toronto.
  */
 
 /** "2024-06" | "2024-06-01" -> Date (safe for both YYYY-MM and full ISO strings). */
@@ -18,25 +22,25 @@ function toDate(dateStr) {
 /** "Jun 2024" */
 export function formatMonthYear(dateStr) {
   const d = toDate(dateStr);
-  return d ? d.toLocaleDateString('en-US', { year: 'numeric', month: 'short' }) : '';
+  return d ? d.toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'short' }) : '';
 }
 
 /** "June 12, 2024" */
 export function formatFullDate(dateStr) {
   const d = toDate(dateStr);
-  return d ? d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }) : '';
+  return d ? d.toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric' }) : '';
 }
 
 /** "Jun 12, 2024" — compact full date, used by Timeline cards. */
 export function formatShortDate(dateStr) {
   const d = toDate(dateStr);
-  return d ? d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' }) : '';
+  return d ? d.toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'short', day: 'numeric' }) : '';
 }
 
 /** "2024" */
 export function formatYear(dateStr) {
   const d = toDate(dateStr);
-  return d ? String(d.getFullYear()) : '';
+  return d ? String(d.getUTCFullYear()) : '';
 }
 
 /**
@@ -58,7 +62,7 @@ export function durationInMonths(startDate, endDate, isCurrent) {
   const end = isCurrent ? new Date() : (toDate(endDate) || new Date());
   return Math.max(
     0,
-    (end.getFullYear() - start.getFullYear()) * 12 + (end.getMonth() - start.getMonth())
+    (end.getUTCFullYear() - start.getUTCFullYear()) * 12 + (end.getUTCMonth() - start.getUTCMonth())
   );
 }
 
@@ -106,7 +110,7 @@ export function groupByYear(items, dateField = 'date') {
   const groups = {};
   for (const item of items) {
     const d = toDate(item[dateField] || item.start_date);
-    const year = d ? d.getFullYear() : 'Undated';
+    const year = d ? d.getUTCFullYear() : 'Undated';
     (groups[year] ||= []).push(item);
   }
   return Object.fromEntries(
@@ -120,7 +124,7 @@ export function getAllYears(...collections) {
   for (const collection of collections) {
     for (const item of collection) {
       const d = toDate(item.date || item.start_date || item.issue_date);
-      if (d) years.add(d.getFullYear());
+      if (d) years.add(d.getUTCFullYear());
     }
   }
   return [...years].sort((a, b) => b - a);
