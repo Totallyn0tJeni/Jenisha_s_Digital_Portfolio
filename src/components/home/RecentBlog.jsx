@@ -28,7 +28,7 @@ export default function RecentBlog({ posts, loading }) {
                 </div>
                 <div className="p-5">
                   <p className="text-xs text-muted-foreground font-mono mb-2">
-                    {post.category}{post.published_date ? ` · ${new Date(post.published_date).toLocaleDateString('en-US', { month: 'long', year: 'numeric' })}` : ''}
+                    {post.category}{post.published_date ? ` · ${new Date(post.published_date).toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', year: 'numeric' })}` : ''}
                   </p>
                   <h3 className="font-display font-semibold text-lg text-foreground leading-snug group-hover:text-primary transition-premium">{post.title}</h3>
                 </div>

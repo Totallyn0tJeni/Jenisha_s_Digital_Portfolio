@@ -39,7 +39,7 @@ export default function AssetGroupDetail() {
                 <Layers className="w-3 h-3" /> {group.count} Images
               </span>
             )}
-            {campaign?.date && <time className="text-sm text-muted-foreground">{new Date(campaign.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long' })}</time>}
+            {campaign?.date && <time className="text-sm text-muted-foreground">{new Date(campaign.date).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long' })}</time>}
           </div>
 
           <h1 className="font-display font-bold text-3xl md:text-5xl text-foreground leading-tight mb-2">{group.title}</h1>

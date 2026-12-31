@@ -41,7 +41,7 @@ export default function Timeline() {
 
   const formatDate = (event) => {
     if (event.date_display) return event.date_display;
-    return event.date ? new Date(event.date).toLocaleDateString('en-US', { year: 'numeric', month: 'short' }) : '';
+    return event.date ? new Date(event.date).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'short' }) : '';
   };
 
   return (

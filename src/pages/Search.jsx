@@ -33,7 +33,7 @@ export default function Search() {
       ...leadership.filter((l) => match(l.organization) || match(l.position)).map((l) => ({ type: 'Leadership', label: l.position, subtitle: l.organization, path: '/experience' })),
       ...organizations.filter((o) => match(o.name)).map((o) => ({ type: 'Organization', label: o.name, subtitle: o.role, path: '/organizations' })),
       ...awards.filter((a) => match(a.title) || match(a.organization)).map((a) => ({ type: 'Award', label: a.title, subtitle: a.organization, path: '/awards' })),
-      ...timeline.filter((t) => match(t.title) || match(t.description)).map((t) => ({ type: 'Timeline', label: t.title, subtitle: t.date ? new Date(t.date).toLocaleDateString('en-US', { year: 'numeric', month: 'short' }) : '', path: '/timeline' })),
+      ...timeline.filter((t) => match(t.title) || match(t.description)).map((t) => ({ type: 'Timeline', label: t.title, subtitle: t.date ? new Date(t.date).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'short' }) : '', path: '/timeline' })),
       ...ugc.filter((u) => match(u.title) || match(u.brand) || match(u.campaign)).map((u) => ({ type: 'UGC', label: u.title, subtitle: u.brand || u.category, path: '/ugc' })),
     ];
   }, [query]);

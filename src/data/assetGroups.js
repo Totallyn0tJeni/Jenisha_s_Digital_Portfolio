@@ -79,7 +79,7 @@ export function getUsedIn(group) {
         if (timelineEvent) {
           used.push({
             type: 'Timeline',
-            label: new Date(timelineEvent.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long' }),
+            label: new Date(timelineEvent.date).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long' }),
             path: `/timeline?highlight=${timelineId}`,
           });
         }

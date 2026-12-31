@@ -14,7 +14,7 @@ import { awards as awardsData } from '@/data/awards';
 import { certifications as certificationsData } from '@/data/certifications';
 import { memberships as membershipsData } from '@/data/memberships';
 
-const formatDate = (dateStr) => dateStr ? new Date(dateStr).toLocaleDateString('en-US', { year: 'numeric', month: 'short' }) : '';
+const formatDate = (dateStr) => dateStr ? new Date(dateStr).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'short' }) : '';
 
 export default function Experience() {
   const experiences = [...experienceData].filter((e) => e.type === 'Work').sort((a, b) => a.order - b.order);
@@ -232,7 +232,7 @@ export default function Experience() {
                       <Star className="w-4 h-4 text-amber-400 flex-shrink-0 mt-1 fill-amber-400" />
                       <div>
                         <p className="text-sm text-foreground font-medium">{award.title}</p>
-                        {(award.organization || award.date) && <p className="text-xs font-mono text-muted-foreground mt-0.5">{[award.organization, award.date ? new Date(award.date).toLocaleDateString('en-US', { year: 'numeric', month: 'short' }) : null].filter(Boolean).join(' · ')}</p>}
+                        {(award.organization || award.date) && <p className="text-xs font-mono text-muted-foreground mt-0.5">{[award.organization, award.date ? new Date(award.date).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'short' }) : null].filter(Boolean).join(' · ')}</p>}
                         {award.description && <p className="text-sm text-muted-foreground mt-1">{award.description}</p>}
                       </div>
                     </motion.div>
@@ -263,7 +263,7 @@ export default function Experience() {
                                   <Award className="w-4 h-4 text-primary flex-shrink-0" />
                                   <span className="text-sm text-muted-foreground truncate">{cert.title}</span>
                                 </div>
-                                {cert.issue_date && <span className="text-xs font-mono text-muted-foreground whitespace-nowrap">{new Date(cert.issue_date).toLocaleDateString('en-US', { year: 'numeric', month: 'short' })}</span>}
+                                {cert.issue_date && <span className="text-xs font-mono text-muted-foreground whitespace-nowrap">{new Date(cert.issue_date).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'short' })}</span>}
                               </div>
                               {children.length > 0 && (
                                 <p className="text-xs text-muted-foreground/70 mt-1.5 pl-6">+{children.length} module certificate{children.length > 1 ? 's' : ''}</p>

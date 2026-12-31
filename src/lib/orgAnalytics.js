@@ -33,8 +33,8 @@ export function getOrganizationAggregation(orgId) {
   if (startDates.length > 0) {
     const earliest = new Date(Math.min(...startDates.map((d) => d.getTime())));
     const latest = isAnyCurrent ? new Date() : (endDates.length > 0 ? new Date(Math.max(...endDates.map((d) => d.getTime()))) : new Date());
-    const years = latest.getFullYear() - earliest.getFullYear() + (isAnyCurrent ? 1 : 0);
-    yearsInvolved = { from: earliest.getFullYear(), to: isAnyCurrent ? 'Present' : latest.getFullYear(), span: Math.max(1, years) };
+    const years = latest.getUTCFullYear() - earliest.getUTCFullYear() + (isAnyCurrent ? 1 : 0);
+    yearsInvolved = { from: earliest.getUTCFullYear(), to: isAnyCurrent ? 'Present' : latest.getUTCFullYear(), span: Math.max(1, years) };
   }
 
   const mediaAssetCount = (grouped.marketing || []).reduce((sum, m) => sum + (m.raw?.count || 1), 0);

@@ -33,7 +33,7 @@ Lately that curiosity has pulled toward AI, entrepreneurship, and innovation —
   quick_facts: [
     { label: 'Studying', value: 'Computer Science 1 (Co-op), McMaster University' },
     { label: 'Based in', value: 'Brampton, Ontario, Canada' },
-    { label: 'Currently', value: 'Marketing & Communications Specialist, Zebra Robotics' },
+    { label: 'Currently', value: 'Board of Directors, Brampton Future Business Leaders of Canada' },
     { label: 'Focus areas', value: 'Full-stack development, marketing strategy, STEM outreach' },
   ],
 

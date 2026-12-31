@@ -106,7 +106,7 @@ export default function CV() {
 }
 
 function formatRange(start, end, isCurrent) {
-  const fmt = (d) => d ? new Date(d).toLocaleDateString('en-US', { year: 'numeric', month: 'short' }) : '';
+  const fmt = (d) => d ? new Date(d).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'short' }) : '';
   const s = fmt(start);
   const e = isCurrent ? 'Present' : fmt(end);
   return [s, e].filter(Boolean).join(' – ');

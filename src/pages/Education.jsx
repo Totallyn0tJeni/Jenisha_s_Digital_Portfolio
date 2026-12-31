@@ -29,7 +29,7 @@ export default function Education() {
                         {item.is_current && <span className="px-2.5 py-0.5 rounded-full text-xs bg-emerald-500/15 text-emerald-500">Current</span>}
                       </div>
                       <p className="text-xs text-muted-foreground mt-1">
-                        {item.start_date ? new Date(item.start_date).toLocaleDateString('en-US', { year: 'numeric', month: 'short' }) : ''} — {item.is_current ? 'Present' : item.end_date ? new Date(item.end_date).toLocaleDateString('en-US', { year: 'numeric', month: 'short' }) : ''}
+                        {item.start_date ? new Date(item.start_date).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'short' }) : ''} — {item.is_current ? 'Present' : item.end_date ? new Date(item.end_date).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'short' }) : ''}
                       </p>
                       {item.gpa && <p className="text-xs text-muted-foreground mt-1">GPA: {item.gpa}</p>}
                       {item.description && <p className="text-muted-foreground text-sm mt-3 leading-relaxed">{item.description}</p>}

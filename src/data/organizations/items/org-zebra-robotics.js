@@ -3,6 +3,6 @@ export default {
   name: "Zebra Robotics",
   role: "Marketing & Communications Specialist (Former Program Volunteer)",
   category: "STEM",
-  is_current: true,
+  is_current: false,
   order: 1,
 }

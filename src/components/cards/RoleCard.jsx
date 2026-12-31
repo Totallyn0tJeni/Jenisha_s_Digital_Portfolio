@@ -4,7 +4,7 @@ import { ArrowUpRight, Briefcase, Megaphone, Cpu, HeartHandshake, Sparkles, Vide
 
 const iconMap = { briefcase: Briefcase, megaphone: Megaphone, cpu: Cpu, 'heart-handshake': HeartHandshake, sparkles: Sparkles, video: Video, 'book-open': BookOpen, globe: Globe, users: Users };
 
-const formatDate = (dateStr) => dateStr ? new Date(dateStr).toLocaleDateString('en-US', { year: 'numeric', month: 'short' }) : '';
+const formatDate = (dateStr) => dateStr ? new Date(dateStr).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'short' }) : '';
 
 // A concise, clickable preview card for a role (professional or leadership).
 // Used on the homepage (Featured Roles) and the Experience page — the single
